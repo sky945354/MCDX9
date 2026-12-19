@@ -1,0 +1,14 @@
+{
+  "mcdx9.button.backend": "Render backend: %s",
+  "mcdx9.backend.auto": "Automatic",
+  "mcdx9.backend.opengl": "OpenGL",
+  "mcdx9.backend.d3d9": "Direct3D 9",
+  "mcdx9.button.unsupported": "DX renderer not supported",
+  "mcdx9.tip.unsupported": "DX rendering engine not supported",
+  "mcdx9.tip.unsupported_detail": "Linux / macOS support may come later",
+  "mcdx9.tip.restart": "Restart the game for this to take effect",
+  "mcdx9.tip.software": "Software rendering (%s), expect very low FPS",
+  "mcdx9.tip.conflict": "Conflicting renderer mod: %s",
+  "mcdx9.tip.d3d9_pending": "Direct3D 9 backend not implemented yet, still OpenGL",
+  "mcdx9.tip.gl_low": "OpenGL is below 3.2, vanilla rendering may not start"
+}

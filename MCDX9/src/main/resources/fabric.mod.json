@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "mcdx9",
+  "version": "${version}",
+  "name": "MC DX9 Renderer",
+  "description": "Experimental Direct3D 9 render backend for Minecraft 1.20.1, aimed at old GPUs that cannot run the OpenGL 3.2 context Blaze3D needs.",
+  "authors": [
+    "Sky9453"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.mcdx9.McDx9Mod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}

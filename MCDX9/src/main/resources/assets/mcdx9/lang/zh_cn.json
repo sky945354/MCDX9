@@ -1,0 +1,14 @@
+{
+  "mcdx9.button.backend": "渲染后端：%s",
+  "mcdx9.backend.auto": "自动",
+  "mcdx9.backend.opengl": "OpenGL",
+  "mcdx9.backend.d3d9": "Direct3D 9",
+  "mcdx9.button.unsupported": "不支持 DX 渲染引擎",
+  "mcdx9.tip.unsupported": "不支持 DX 渲染引擎",
+  "mcdx9.tip.unsupported_detail": "后续可能适配 Linux / macOS",
+  "mcdx9.tip.restart": "需要重启游戏后生效",
+  "mcdx9.tip.software": "当前为软件渲染（%s），帧率会极低",
+  "mcdx9.tip.conflict": "检测到不兼容的渲染模组：%s",
+  "mcdx9.tip.d3d9_pending": "Direct3D 9 后端尚未实现，仍由 OpenGL 渲染",
+  "mcdx9.tip.gl_low": "OpenGL 低于 3.2，原版渲染可能无法启动"
+}
